@@ -1,0 +1,8 @@
+{
+  "/v1.0": {
+    "target": "http://api-ofertas-empresas.k8stst.gscorp.ad",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
